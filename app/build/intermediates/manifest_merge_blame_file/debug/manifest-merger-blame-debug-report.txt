@@ -1,0 +1,128 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.learningassistant.app"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->/Users/karun/Downloads/LLMLearningAssistant/app/src/main/AndroidManifest.xml:4:5-67
+11-->/Users/karun/Downloads/LLMLearningAssistant/app/src/main/AndroidManifest.xml:4:22-64
+12
+13    <permission
+13-->[androidx.core:core:1.9.0] /Users/karun/.gradle/caches/transforms-3/0b3d22ab099177b3472464321ad2c41c/transformed/core-1.9.0/AndroidManifest.xml:22:5-24:47
+14        android:name="com.learningassistant.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+14-->[androidx.core:core:1.9.0] /Users/karun/.gradle/caches/transforms-3/0b3d22ab099177b3472464321ad2c41c/transformed/core-1.9.0/AndroidManifest.xml:23:9-81
+15        android:protectionLevel="signature" />
+15-->[androidx.core:core:1.9.0] /Users/karun/.gradle/caches/transforms-3/0b3d22ab099177b3472464321ad2c41c/transformed/core-1.9.0/AndroidManifest.xml:24:9-44
+16
+17    <uses-permission android:name="com.learningassistant.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+17-->[androidx.core:core:1.9.0] /Users/karun/.gradle/caches/transforms-3/0b3d22ab099177b3472464321ad2c41c/transformed/core-1.9.0/AndroidManifest.xml:26:5-97
+17-->[androidx.core:core:1.9.0] /Users/karun/.gradle/caches/transforms-3/0b3d22ab099177b3472464321ad2c41c/transformed/core-1.9.0/AndroidManifest.xml:26:22-94
+18
+19    <application
+19-->/Users/karun/Downloads/LLMLearningAssistant/app/src/main/AndroidManifest.xml:6:5-29:19
+20        android:allowBackup="true"
+20-->/Users/karun/Downloads/LLMLearningAssistant/app/src/main/AndroidManifest.xml:7:9-35
+21        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+21-->[androidx.core:core:1.9.0] /Users/karun/.gradle/caches/transforms-3/0b3d22ab099177b3472464321ad2c41c/transformed/core-1.9.0/AndroidManifest.xml:28:18-86
+22        android:debuggable="true"
+23        android:extractNativeLibs="false"
+24        android:icon="@mipmap/ic_launcher"
+24-->/Users/karun/Downloads/LLMLearningAssistant/app/src/main/AndroidManifest.xml:8:9-43
+25        android:label="@string/app_name"
+25-->/Users/karun/Downloads/LLMLearningAssistant/app/src/main/AndroidManifest.xml:9:9-41
+26        android:roundIcon="@mipmap/ic_launcher_round"
+26-->/Users/karun/Downloads/LLMLearningAssistant/app/src/main/AndroidManifest.xml:10:9-54
+27        android:supportsRtl="true"
+27-->/Users/karun/Downloads/LLMLearningAssistant/app/src/main/AndroidManifest.xml:11:9-35
+28        android:testOnly="true"
+29        android:theme="@style/Theme.LLMLearningAssistant" >
+29-->/Users/karun/Downloads/LLMLearningAssistant/app/src/main/AndroidManifest.xml:12:9-58
+30        <activity
+30-->/Users/karun/Downloads/LLMLearningAssistant/app/src/main/AndroidManifest.xml:14:9-21:20
+31            android:name="com.learningassistant.app.LoginActivity"
+31-->/Users/karun/Downloads/LLMLearningAssistant/app/src/main/AndroidManifest.xml:15:13-42
+32            android:exported="true" >
+32-->/Users/karun/Downloads/LLMLearningAssistant/app/src/main/AndroidManifest.xml:16:13-36
+33            <intent-filter>
+33-->/Users/karun/Downloads/LLMLearningAssistant/app/src/main/AndroidManifest.xml:17:13-20:29
+34                <action android:name="android.intent.action.MAIN" />
+34-->/Users/karun/Downloads/LLMLearningAssistant/app/src/main/AndroidManifest.xml:18:17-69
+34-->/Users/karun/Downloads/LLMLearningAssistant/app/src/main/AndroidManifest.xml:18:25-66
+35
+36                <category android:name="android.intent.category.LAUNCHER" />
+36-->/Users/karun/Downloads/LLMLearningAssistant/app/src/main/AndroidManifest.xml:19:17-77
+36-->/Users/karun/Downloads/LLMLearningAssistant/app/src/main/AndroidManifest.xml:19:27-74
+37            </intent-filter>
+38        </activity>
+39        <activity
+39-->/Users/karun/Downloads/LLMLearningAssistant/app/src/main/AndroidManifest.xml:22:9-82
+40            android:name="com.learningassistant.app.RegisterActivity"
+40-->/Users/karun/Downloads/LLMLearningAssistant/app/src/main/AndroidManifest.xml:22:19-51
+41            android:exported="false" />
+41-->/Users/karun/Downloads/LLMLearningAssistant/app/src/main/AndroidManifest.xml:22:55-79
+42        <activity
+42-->/Users/karun/Downloads/LLMLearningAssistant/app/src/main/AndroidManifest.xml:23:9-82
+43            android:name="com.learningassistant.app.InterestsActivity"
+43-->/Users/karun/Downloads/LLMLearningAssistant/app/src/main/AndroidManifest.xml:23:19-52
+44            android:exported="false" />
+44-->/Users/karun/Downloads/LLMLearningAssistant/app/src/main/AndroidManifest.xml:23:55-79
+45        <activity
+45-->/Users/karun/Downloads/LLMLearningAssistant/app/src/main/AndroidManifest.xml:24:9-82
+46            android:name="com.learningassistant.app.DashboardActivity"
+46-->/Users/karun/Downloads/LLMLearningAssistant/app/src/main/AndroidManifest.xml:24:19-52
+47            android:exported="false" />
+47-->/Users/karun/Downloads/LLMLearningAssistant/app/src/main/AndroidManifest.xml:24:55-79
+48        <activity
+48-->/Users/karun/Downloads/LLMLearningAssistant/app/src/main/AndroidManifest.xml:25:9-82
+49            android:name="com.learningassistant.app.QuizActivity"
+49-->/Users/karun/Downloads/LLMLearningAssistant/app/src/main/AndroidManifest.xml:25:19-47
+50            android:exported="false" />
+50-->/Users/karun/Downloads/LLMLearningAssistant/app/src/main/AndroidManifest.xml:25:55-79
+51        <activity
+51-->/Users/karun/Downloads/LLMLearningAssistant/app/src/main/AndroidManifest.xml:26:9-82
+52            android:name="com.learningassistant.app.ResultsActivity"
+52-->/Users/karun/Downloads/LLMLearningAssistant/app/src/main/AndroidManifest.xml:26:19-50
+53            android:exported="false" />
+53-->/Users/karun/Downloads/LLMLearningAssistant/app/src/main/AndroidManifest.xml:26:55-79
+54        <activity
+54-->/Users/karun/Downloads/LLMLearningAssistant/app/src/main/AndroidManifest.xml:27:9-82
+55            android:name="com.learningassistant.app.FlashcardsActivity"
+55-->/Users/karun/Downloads/LLMLearningAssistant/app/src/main/AndroidManifest.xml:27:19-53
+56            android:exported="false" />
+56-->/Users/karun/Downloads/LLMLearningAssistant/app/src/main/AndroidManifest.xml:27:55-79
+57        <activity
+57-->/Users/karun/Downloads/LLMLearningAssistant/app/src/main/AndroidManifest.xml:28:9-82
+58            android:name="com.learningassistant.app.StudyPlanActivity"
+58-->/Users/karun/Downloads/LLMLearningAssistant/app/src/main/AndroidManifest.xml:28:19-52
+59            android:exported="false" />
+59-->/Users/karun/Downloads/LLMLearningAssistant/app/src/main/AndroidManifest.xml:28:55-79
+60
+61        <provider
+61-->[androidx.emoji2:emoji2:1.2.0] /Users/karun/.gradle/caches/transforms-3/62b28d7eb847e7abf6aaaff8ea6ef2f1/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:24:9-32:20
+62            android:name="androidx.startup.InitializationProvider"
+62-->[androidx.emoji2:emoji2:1.2.0] /Users/karun/.gradle/caches/transforms-3/62b28d7eb847e7abf6aaaff8ea6ef2f1/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:25:13-67
+63            android:authorities="com.learningassistant.app.androidx-startup"
+63-->[androidx.emoji2:emoji2:1.2.0] /Users/karun/.gradle/caches/transforms-3/62b28d7eb847e7abf6aaaff8ea6ef2f1/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:26:13-68
+64            android:exported="false" >
+64-->[androidx.emoji2:emoji2:1.2.0] /Users/karun/.gradle/caches/transforms-3/62b28d7eb847e7abf6aaaff8ea6ef2f1/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:27:13-37
+65            <meta-data
+65-->[androidx.emoji2:emoji2:1.2.0] /Users/karun/.gradle/caches/transforms-3/62b28d7eb847e7abf6aaaff8ea6ef2f1/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:29:13-31:52
+66                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+66-->[androidx.emoji2:emoji2:1.2.0] /Users/karun/.gradle/caches/transforms-3/62b28d7eb847e7abf6aaaff8ea6ef2f1/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:30:17-75
+67                android:value="androidx.startup" />
+67-->[androidx.emoji2:emoji2:1.2.0] /Users/karun/.gradle/caches/transforms-3/62b28d7eb847e7abf6aaaff8ea6ef2f1/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:31:17-49
+68            <meta-data
+68-->[androidx.lifecycle:lifecycle-process:2.4.1] /Users/karun/.gradle/caches/transforms-3/8f0daf5ec35b9913989e33b1efc5d043/transformed/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:31:13-33:52
+69                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+69-->[androidx.lifecycle:lifecycle-process:2.4.1] /Users/karun/.gradle/caches/transforms-3/8f0daf5ec35b9913989e33b1efc5d043/transformed/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:32:17-78
+70                android:value="androidx.startup" />
+70-->[androidx.lifecycle:lifecycle-process:2.4.1] /Users/karun/.gradle/caches/transforms-3/8f0daf5ec35b9913989e33b1efc5d043/transformed/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:33:17-49
+71        </provider>
+72    </application>
+73
+74</manifest>

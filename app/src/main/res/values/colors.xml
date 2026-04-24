@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#0077B6</color>
+    <color name="colorPrimaryDark">#005F8A</color>
+    <color name="colorPrimaryLight">#00B4D8</color>
+    <color name="colorAccent">#00C853</color>
+    <color name="colorBackground">#E0F7FA</color>
+    <color name="colorSurface">#FFFFFF</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+    <color name="colorTextPrimary">#1A1A1A</color>
+    <color name="colorTextSecondary">#757575</color>
+    <color name="colorCorrect">#4CAF50</color>
+    <color name="colorIncorrect">#F44336</color>
+    <color name="colorCardBg">#FFFFFF</color>
+    <color name="colorDivider">#E0E0E0</color>
+    <color name="colorAiBadge">#FF6F00</color>
+    <color name="colorAiBadgeBg">#FFF8E1</color>
+    <color name="colorHintBg">#E3F2FD</color>
+    <color name="colorButtonGreen">#00C853</color>
+    <color name="colorButtonGreenDark">#00962C</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>
