@@ -13,6 +13,8 @@ import com.learningassistant.app.adapters.ResultsAdapter;
 import com.learningassistant.app.models.Question;
 import com.learningassistant.app.models.Quiz;
 import com.learningassistant.app.models.QuizResult;
+import com.learningassistant.app.helpers.DatabaseHelper;
+import com.learningassistant.app.utils.PreferenceManager;
 import java.util.ArrayList;
 import java.util.List;
 
@@ -61,6 +63,9 @@ public class ResultsActivity extends AppCompatActivity {
         rv.setAdapter(adapter);
         rv.startAnimation(AnimationUtils.loadAnimation(this, R.anim.slide_up));
 
+        // IMPORTANT: Save results to history
+        saveToHistory(quiz, userAnswers, questions);
+
         btnContinue.setOnClickListener(v -> {
             Intent intent = new Intent(this, DashboardActivity.class);
             intent.setFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP);
@@ -68,6 +73,59 @@ public class ResultsActivity extends AppCompatActivity {
             overridePendingTransition(R.anim.slide_in_left, R.anim.slide_out_right);
             finish();
         });
+    }
+
+    /**
+     * Save quiz results to history database and update user statistics
+     */
+    private void saveToHistory(Quiz quiz, int[] userAnswers, List<Question> questions) {
+        DatabaseHelper db = new DatabaseHelper(this);
+        PreferenceManager prefManager = new PreferenceManager(this);
+
+        // Get subject from quiz topicTag
+        String subject = quiz != null && quiz.getTopicTag() != null ? quiz.getTopicTag() : "General";
+
+        if (quiz != null && userAnswers != null && questions != null) {
+            for (int i = 0; i < questions.size(); i++) {
+                Question question = questions.get(i);
+
+                // Get user's answer index (handle out of bounds)
+                int userAnswerIndex = i < userAnswers.length ? userAnswers[i] : -1;
+
+                // Get question text - using getText() method
+                String questionText = question.getText();
+
+                // Get correct answer index - using getCorrectIndex() method
+                int correctIndex = question.getCorrectIndex();
+
+                // Check if user answer is correct
+                boolean isCorrect = (userAnswerIndex == correctIndex);
+
+                // Get answer texts
+                List<String> options = question.getOptions();
+                String userAnswer = "No answer";
+                String correctAnswer = "";
+
+                if (userAnswerIndex >= 0 && userAnswerIndex < options.size()) {
+                    userAnswer = options.get(userAnswerIndex);
+                }
+
+                if (correctIndex >= 0 && correctIndex < options.size()) {
+                    correctAnswer = options.get(correctIndex);
+                }
+
+                // Save to database
+                db.insertHistory(questionText, userAnswer, correctAnswer, isCorrect, subject);
+
+                // Update user statistics
+                prefManager.incrementTotalQuestions();
+                if (isCorrect) {
+                    prefManager.incrementCorrectAnswers();
+                } else {
+                    prefManager.incrementIncorrectAnswers();
+                }
+            }
+        }
     }
 
     @Override

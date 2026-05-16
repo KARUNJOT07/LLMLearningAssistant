@@ -59,8 +59,8 @@ public class ResultsAdapter extends RecyclerView.Adapter<ResultsAdapter.ViewHold
         // Restore explanation if already loaded
         if (qr.hasExplanation()) {
             h.cardExplain.setVisibility(View.VISIBLE);
-            h.tvExplainPrompt.setText("📤 Prompt sent to AI:\n" + qr.getPromptUsed());
             h.tvExplainResponse.setText("🤖 AI Response:\n" + qr.getAiExplanation());
+            h.tvExplainPrompt.setVisibility(View.GONE); // Hide prompt section
         } else {
             h.cardExplain.setVisibility(View.GONE);
         }
@@ -86,35 +86,41 @@ public class ResultsAdapter extends RecyclerView.Adapter<ResultsAdapter.ViewHold
             String userAns2= (userIdx >= 0 && userIdx < opts.size())
                     ? opts.get(userIdx) : "Not answered";
 
-            ClaudeApiHelper.explainAnswer(
-                    q.getText(), opts, userAns2, q.getCorrectAnswer(),
-                    qr.isCorrect(),
-                    new ClaudeApiHelper.ApiCallback() {
-                        @Override
-                        public void onSuccess(String response, String promptUsed) {
-                            qr.setLoadingExplanation(false);
-                            qr.setHasExplanation(true);
-                            qr.setAiExplanation(response);
-                            qr.setPromptUsed(promptUsed);
-                            h.pbExplainLoading.setVisibility(View.GONE);
-                            h.tvExplainPrompt.setVisibility(View.VISIBLE);
-                            h.tvExplainResponse.setVisibility(View.VISIBLE);
-                            h.tvExplainPrompt.setText("📤 Prompt sent to AI:\n" + promptUsed);
-                            h.tvExplainResponse.setText("🤖 AI Response:\n" + response);
-                            h.btnExplain.setEnabled(true);
-                            h.btnExplain.setText("🤖 Explain Answer");
-                        }
+            // Build explanation prompt
+            String prompt = "Explain why the answer to this question is '" + q.getCorrectAnswer() + "'.\n\n" +
+                    "Question: " + q.getText() + "\n" +
+                    "User answered: " + userAns2 + "\n" +
+                    "Correct answer: " + q.getCorrectAnswer() + "\n" +
+                    "Result: " + (qr.isCorrect() ? "Correct" : "Incorrect");
 
-                        @Override
-                        public void onError(String errorMessage) {
-                            qr.setLoadingExplanation(false);
-                            h.pbExplainLoading.setVisibility(View.GONE);
-                            h.tvExplainError.setVisibility(View.VISIBLE);
-                            h.tvExplainError.setText("⚠ " + errorMessage);
-                            h.btnExplain.setEnabled(true);
-                            h.btnExplain.setText("🤖 Explain Answer");
-                        }
-                    });
+            // Create ClaudeApiHelper instance and call with simplified callback
+            ClaudeApiHelper helper = new ClaudeApiHelper();
+
+            // For now, we'll just use a simple prompt without the explain method
+            // You can add explainAnswer method to ClaudeApiHelper later
+            helper.generateQuestions(prompt, 1, new ClaudeApiHelper.ClaudeCallback() {
+                @Override
+                public void onSuccess(String response) {
+                    qr.setLoadingExplanation(false);
+                    qr.setHasExplanation(true);
+                    qr.setAiExplanation(response);
+                    h.pbExplainLoading.setVisibility(View.GONE);
+                    h.tvExplainResponse.setVisibility(View.VISIBLE);
+                    h.tvExplainResponse.setText("🤖 AI Response:\n" + response);
+                    h.btnExplain.setEnabled(true);
+                    h.btnExplain.setText("🤖 Explain Answer");
+                }
+
+                @Override
+                public void onError(String errorMessage) {
+                    qr.setLoadingExplanation(false);
+                    h.pbExplainLoading.setVisibility(View.GONE);
+                    h.tvExplainError.setVisibility(View.VISIBLE);
+                    h.tvExplainError.setText("⚠ " + errorMessage);
+                    h.btnExplain.setEnabled(true);
+                    h.btnExplain.setText("🤖 Explain Answer");
+                }
+            });
         });
     }
 

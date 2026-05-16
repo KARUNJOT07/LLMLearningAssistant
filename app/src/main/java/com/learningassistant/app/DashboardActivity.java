@@ -72,16 +72,34 @@ public class DashboardActivity extends AppCompatActivity {
         return true;
     }
 
+
     @Override
     public boolean onOptionsItemSelected(MenuItem item) {
         int id = item.getItemId();
-        if (id == R.id.action_logout) {
+
+        if (id == R.id.action_history) {
+            startActivity(new Intent(this, HistoryActivity.class));
+            overridePendingTransition(R.anim.slide_in_right, R.anim.slide_out_left);
+            return true;
+        }
+        else if (id == R.id.action_profile) {
+            startActivity(new Intent(this, ProfileActivity.class));
+            overridePendingTransition(R.anim.slide_in_right, R.anim.slide_out_left);
+            return true;
+        }
+        else if (id == R.id.action_upgrade) {
+            startActivity(new Intent(this, UpgradeActivity.class));
+            overridePendingTransition(R.anim.slide_in_right, R.anim.slide_out_left);
+            return true;
+        }
+        else if (id == R.id.action_logout) {
             getSharedPreferences("UserPrefs", MODE_PRIVATE).edit().clear().apply();
             startActivity(new Intent(this, LoginActivity.class));
             overridePendingTransition(R.anim.slide_in_left, R.anim.slide_out_right);
             finish();
             return true;
         }
+
         return super.onOptionsItemSelected(item);
     }
 

@@ -10,7 +10,6 @@ import androidx.appcompat.widget.Toolbar;
 import com.learningassistant.app.helpers.ClaudeApiHelper;
 import com.learningassistant.app.models.Question;
 import com.learningassistant.app.models.Quiz;
-import java.util.ArrayList;
 import java.util.List;
 
 public class QuizActivity extends AppCompatActivity {
@@ -155,14 +154,23 @@ public class QuizActivity extends AppCompatActivity {
 
         cardHint.startAnimation(AnimationUtils.loadAnimation(this, R.anim.slide_up));
 
-        ClaudeApiHelper.getHint(q.getText(), q.getOptions(), new ClaudeApiHelper.ApiCallback() {
+        // Build hint prompt
+        String prompt = "Give a helpful hint (without revealing the answer) for this question:\n\n" +
+                q.getText() + "\n\nOptions:\n";
+        List<String> options = q.getOptions();
+        for (int i = 0; i < options.size(); i++) {
+            prompt += (char)('A' + i) + ". " + options.get(i) + "\n";
+        }
+
+        // Create ClaudeApiHelper instance and get hint
+        ClaudeApiHelper helper = new ClaudeApiHelper();
+        helper.generateQuestions(prompt, 1, new ClaudeApiHelper.ClaudeCallback() {
             @Override
-            public void onSuccess(String response, String promptUsed) {
+            public void onSuccess(String response) {
                 pbHintLoading.setVisibility(View.GONE);
-                tvHintPrompt.setVisibility(View.VISIBLE);
                 tvHintResponse.setVisibility(View.VISIBLE);
-                tvHintPrompt.setText("📤 Prompt sent to AI:\n" + promptUsed);
-                tvHintResponse.setText("🤖 AI Response:\n" + response);
+                tvHintPrompt.setVisibility(View.GONE); // Hide prompt section
+                tvHintResponse.setText("🤖 AI Hint:\n" + response);
                 btnHint.setEnabled(true);
             }
 

@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "com.learningassistant.app-mergeDebugResources-27:/values-en-rCA/values-en-rCA.xml",
+            "outputFile": "com.learningassistant.app-mergeDebugResources-34:/values-en-rCA/values-en-rCA.xml",
             "map": [
                 {
                     "source": "/Users/karun/.gradle/caches/transforms-3/27f944d5dd141e8c451c2518b7151c40/transformed/appcompat-1.6.1/res/values-en-rCA/values-en-rCA.xml",

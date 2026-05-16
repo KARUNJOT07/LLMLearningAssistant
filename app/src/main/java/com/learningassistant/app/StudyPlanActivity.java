@@ -71,14 +71,19 @@ public class StudyPlanActivity extends AppCompatActivity {
         tvPromptText.setVisibility(View.GONE);
         scrollResult.setVisibility(View.GONE);
 
-        ClaudeApiHelper.generateStudyPlan(userInterests, new ClaudeApiHelper.ApiCallback() {
-            @Override
-            public void onSuccess(String response, String promptUsed) {
-                setLoading(false);
-                tvPromptLabel.setVisibility(View.VISIBLE);
-                tvPromptText.setVisibility(View.VISIBLE);
-                tvPromptText.setText(promptUsed);
+        // Create ClaudeApiHelper instance
+        ClaudeApiHelper helper = new ClaudeApiHelper();
 
+        // Build topic string from interests
+        String topic = String.join(", ", userInterests);
+
+        // Call generateStudyPlan with ClaudeCallback
+        helper.generateStudyPlan(topic, new ClaudeApiHelper.ClaudeCallback() {
+            @Override
+            public void onSuccess(String response) {
+                setLoading(false);
+
+                // Show the result
                 scrollResult.setVisibility(View.VISIBLE);
                 tvPlanOutput.setText(response);
                 scrollResult.startAnimation(AnimationUtils.loadAnimation(
@@ -97,11 +102,14 @@ public class StudyPlanActivity extends AppCompatActivity {
     private void setLoading(boolean loading) {
         pbLoading.setVisibility(loading ? View.VISIBLE : View.GONE);
         btnGenerate.setEnabled(!loading);
-        btnGenerate.setText(loading ? "Generating plan…" : getString(R.string.btn_generate_plan));
+        btnGenerate.setText(loading ? "Generating plan…" : "Generate Study Plan");
     }
 
     @Override
-    public boolean onSupportNavigateUp() { onBackPressed(); return true; }
+    public boolean onSupportNavigateUp() {
+        onBackPressed();
+        return true;
+    }
 
     @Override
     public void onBackPressed() {

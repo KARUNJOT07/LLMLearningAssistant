@@ -1,146 +1,206 @@
 [
     {
-        "merged": "com.learningassistant.app-merged_res-29:/drawable_interest_chip_unselected.xml.flat",
-        "source": "com.learningassistant.app-main-31:/drawable/interest_chip_unselected.xml"
+        "merged": "com.learningassistant.app-merged_res-36:/drawable_hint_card_bg.xml.flat",
+        "source": "com.learningassistant.app-main-38:/drawable/hint_card_bg.xml"
     },
     {
-        "merged": "com.learningassistant.app-merged_res-29:/anim_slide_out_left.xml.flat",
-        "source": "com.learningassistant.app-main-31:/anim/slide_out_left.xml"
+        "merged": "com.learningassistant.app-merged_res-36:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.learningassistant.app-main-38:/mipmap-mdpi/ic_launcher.png"
     },
     {
-        "merged": "com.learningassistant.app-merged_res-29:/layout_item_result.xml.flat",
-        "source": "com.learningassistant.app-main-31:/layout/item_result.xml"
+        "merged": "com.learningassistant.app-merged_res-36:/drawable_popular_badge_bg.xml.flat",
+        "source": "com.learningassistant.app-main-38:/drawable/popular_badge_bg.xml"
     },
     {
-        "merged": "com.learningassistant.app-merged_res-29:/mipmap-xhdpi_ic_launcher_round.png.flat",
-        "source": "com.learningassistant.app-main-31:/mipmap-xhdpi/ic_launcher_round.png"
+        "merged": "com.learningassistant.app-merged_res-36:/drawable_ic_check_green.xml.flat",
+        "source": "com.learningassistant.app-main-38:/drawable/ic_check_green.xml"
     },
     {
-        "merged": "com.learningassistant.app-merged_res-29:/mipmap-mdpi_ic_launcher.png.flat",
-        "source": "com.learningassistant.app-main-31:/mipmap-mdpi/ic_launcher.png"
+        "merged": "com.learningassistant.app-merged_res-36:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "com.learningassistant.app-main-38:/mipmap-mdpi/ic_launcher_round.png"
     },
     {
-        "merged": "com.learningassistant.app-merged_res-29:/layout_activity_interests.xml.flat",
-        "source": "com.learningassistant.app-main-31:/layout/activity_interests.xml"
+        "merged": "com.learningassistant.app-merged_res-36:/layout_item_result.xml.flat",
+        "source": "com.learningassistant.app-main-38:/layout/item_result.xml"
     },
     {
-        "merged": "com.learningassistant.app-merged_res-29:/drawable_interest_chip_selected.xml.flat",
-        "source": "com.learningassistant.app-main-31:/drawable/interest_chip_selected.xml"
+        "merged": "com.learningassistant.app-merged_res-36:/anim_fade_out.xml.flat",
+        "source": "com.learningassistant.app-main-38:/anim/fade_out.xml"
     },
     {
-        "merged": "com.learningassistant.app-merged_res-29:/mipmap-xhdpi_ic_launcher.png.flat",
-        "source": "com.learningassistant.app-main-31:/mipmap-xhdpi/ic_launcher.png"
+        "merged": "com.learningassistant.app-merged_res-36:/menu_menu_dashboard.xml.flat",
+        "source": "com.learningassistant.app-main-38:/menu/menu_dashboard.xml"
     },
     {
-        "merged": "com.learningassistant.app-merged_res-29:/layout_item_quiz_card.xml.flat",
-        "source": "com.learningassistant.app-main-31:/layout/item_quiz_card.xml"
+        "merged": "com.learningassistant.app-merged_res-36:/anim_slide_out_right.xml.flat",
+        "source": "com.learningassistant.app-main-38:/anim/slide_out_right.xml"
     },
     {
-        "merged": "com.learningassistant.app-merged_res-29:/mipmap-hdpi_ic_launcher_round.png.flat",
-        "source": "com.learningassistant.app-main-31:/mipmap-hdpi/ic_launcher_round.png"
+        "merged": "com.learningassistant.app-merged_res-36:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "com.learningassistant.app-main-38:/mipmap-hdpi/ic_launcher_round.png"
     },
     {
-        "merged": "com.learningassistant.app-merged_res-29:/mipmap-hdpi_ic_launcher.png.flat",
-        "source": "com.learningassistant.app-main-31:/mipmap-hdpi/ic_launcher.png"
+        "merged": "com.learningassistant.app-merged_res-36:/layout_activity_interests.xml.flat",
+        "source": "com.learningassistant.app-main-38:/layout/activity_interests.xml"
     },
     {
-        "merged": "com.learningassistant.app-merged_res-29:/mipmap-xxxhdpi_ic_launcher.png.flat",
-        "source": "com.learningassistant.app-main-31:/mipmap-xxxhdpi/ic_launcher.png"
+        "merged": "com.learningassistant.app-merged_res-36:/drawable_ic_share.xml.flat",
+        "source": "com.learningassistant.app-main-38:/drawable/ic_share.xml"
     },
     {
-        "merged": "com.learningassistant.app-merged_res-29:/anim_fade_in.xml.flat",
-        "source": "com.learningassistant.app-main-31:/anim/fade_in.xml"
+        "merged": "com.learningassistant.app-merged_res-36:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "com.learningassistant.app-main-38:/mipmap-xxhdpi/ic_launcher_round.png"
     },
     {
-        "merged": "com.learningassistant.app-merged_res-29:/drawable_flashcard_bg.xml.flat",
-        "source": "com.learningassistant.app-main-31:/drawable/flashcard_bg.xml"
+        "merged": "com.learningassistant.app-merged_res-36:/drawable_ic_back_arrow.xml.flat",
+        "source": "com.learningassistant.app-main-38:/drawable/ic_back_arrow.xml"
     },
     {
-        "merged": "com.learningassistant.app-merged_res-29:/anim_slide_out_right.xml.flat",
-        "source": "com.learningassistant.app-main-31:/anim/slide_out_right.xml"
+        "merged": "com.learningassistant.app-merged_res-36:/drawable_ic_crown.xml.flat",
+        "source": "com.learningassistant.app-main-38:/drawable/ic_crown.xml"
     },
     {
-        "merged": "com.learningassistant.app-merged_res-29:/anim_slide_in_left.xml.flat",
-        "source": "com.learningassistant.app-main-31:/anim/slide_in_left.xml"
+        "merged": "com.learningassistant.app-merged_res-36:/layout_activity_quiz.xml.flat",
+        "source": "com.learningassistant.app-main-38:/layout/activity_quiz.xml"
     },
     {
-        "merged": "com.learningassistant.app-merged_res-29:/layout_activity_results.xml.flat",
-        "source": "com.learningassistant.app-main-31:/layout/activity_results.xml"
+        "merged": "com.learningassistant.app-merged_res-36:/layout_activity_upgrade.xml.flat",
+        "source": "com.learningassistant.app-main-38:/layout/activity_upgrade.xml"
     },
     {
-        "merged": "com.learningassistant.app-merged_res-29:/mipmap-mdpi_ic_launcher_round.png.flat",
-        "source": "com.learningassistant.app-main-31:/mipmap-mdpi/ic_launcher_round.png"
+        "merged": "com.learningassistant.app-merged_res-36:/layout_activity_dashboard.xml.flat",
+        "source": "com.learningassistant.app-main-38:/layout/activity_dashboard.xml"
     },
     {
-        "merged": "com.learningassistant.app-merged_res-29:/anim_shake.xml.flat",
-        "source": "com.learningassistant.app-main-31:/anim/shake.xml"
+        "merged": "com.learningassistant.app-merged_res-36:/drawable_interest_chip_unselected.xml.flat",
+        "source": "com.learningassistant.app-main-38:/drawable/interest_chip_unselected.xml"
     },
     {
-        "merged": "com.learningassistant.app-merged_res-29:/layout_activity_study_plan.xml.flat",
-        "source": "com.learningassistant.app-main-31:/layout/activity_study_plan.xml"
+        "merged": "com.learningassistant.app-merged_res-36:/anim_fade_in.xml.flat",
+        "source": "com.learningassistant.app-main-38:/anim/fade_in.xml"
     },
     {
-        "merged": "com.learningassistant.app-merged_res-29:/anim_slide_up.xml.flat",
-        "source": "com.learningassistant.app-main-31:/anim/slide_up.xml"
+        "merged": "com.learningassistant.app-merged_res-36:/layout_dialog_share.xml.flat",
+        "source": "com.learningassistant.app-main-38:/layout/dialog_share.xml"
     },
     {
-        "merged": "com.learningassistant.app-merged_res-29:/anim_fade_out.xml.flat",
-        "source": "com.learningassistant.app-main-31:/anim/fade_out.xml"
+        "merged": "com.learningassistant.app-merged_res-36:/drawable_ic_profile.xml.flat",
+        "source": "com.learningassistant.app-main-38:/drawable/ic_profile.xml"
     },
     {
-        "merged": "com.learningassistant.app-merged_res-29:/layout_activity_login.xml.flat",
-        "source": "com.learningassistant.app-main-31:/layout/activity_login.xml"
+        "merged": "com.learningassistant.app-merged_res-36:/xml_file_paths.xml.flat",
+        "source": "com.learningassistant.app-main-38:/xml/file_paths.xml"
     },
     {
-        "merged": "com.learningassistant.app-merged_res-29:/menu_menu_dashboard.xml.flat",
-        "source": "com.learningassistant.app-main-31:/menu/menu_dashboard.xml"
+        "merged": "com.learningassistant.app-merged_res-36:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.learningassistant.app-main-38:/mipmap-xhdpi/ic_launcher.png"
     },
     {
-        "merged": "com.learningassistant.app-merged_res-29:/mipmap-xxhdpi_ic_launcher_round.png.flat",
-        "source": "com.learningassistant.app-main-31:/mipmap-xxhdpi/ic_launcher_round.png"
+        "merged": "com.learningassistant.app-merged_res-36:/anim_shake.xml.flat",
+        "source": "com.learningassistant.app-main-38:/anim/shake.xml"
     },
     {
-        "merged": "com.learningassistant.app-merged_res-29:/layout_activity_flashcards.xml.flat",
-        "source": "com.learningassistant.app-main-31:/layout/activity_flashcards.xml"
+        "merged": "com.learningassistant.app-merged_res-36:/layout_activity_profile.xml.flat",
+        "source": "com.learningassistant.app-main-38:/layout/activity_profile.xml"
     },
     {
-        "merged": "com.learningassistant.app-merged_res-29:/drawable_badge_ai_bg.xml.flat",
-        "source": "com.learningassistant.app-main-31:/drawable/badge_ai_bg.xml"
+        "merged": "com.learningassistant.app-merged_res-36:/anim_slide_in_left.xml.flat",
+        "source": "com.learningassistant.app-main-38:/anim/slide_in_left.xml"
     },
     {
-        "merged": "com.learningassistant.app-merged_res-29:/anim_slide_in_right.xml.flat",
-        "source": "com.learningassistant.app-main-31:/anim/slide_in_right.xml"
+        "merged": "com.learningassistant.app-merged_res-36:/anim_slide_in_right.xml.flat",
+        "source": "com.learningassistant.app-main-38:/anim/slide_in_right.xml"
     },
     {
-        "merged": "com.learningassistant.app-merged_res-29:/drawable_rounded_card_blue.xml.flat",
-        "source": "com.learningassistant.app-main-31:/drawable/rounded_card_blue.xml"
+        "merged": "com.learningassistant.app-merged_res-36:/drawable_ic_history.xml.flat",
+        "source": "com.learningassistant.app-main-38:/drawable/ic_history.xml"
     },
     {
-        "merged": "com.learningassistant.app-merged_res-29:/mipmap-xxhdpi_ic_launcher.png.flat",
-        "source": "com.learningassistant.app-main-31:/mipmap-xxhdpi/ic_launcher.png"
+        "merged": "com.learningassistant.app-merged_res-36:/layout_item_quiz_card.xml.flat",
+        "source": "com.learningassistant.app-main-38:/layout/item_quiz_card.xml"
     },
     {
-        "merged": "com.learningassistant.app-merged_res-29:/layout_activity_register.xml.flat",
-        "source": "com.learningassistant.app-main-31:/layout/activity_register.xml"
+        "merged": "com.learningassistant.app-merged_res-36:/drawable_interest_chip_selected.xml.flat",
+        "source": "com.learningassistant.app-main-38:/drawable/interest_chip_selected.xml"
     },
     {
-        "merged": "com.learningassistant.app-merged_res-29:/drawable_edittext_bg.xml.flat",
-        "source": "com.learningassistant.app-main-31:/drawable/edittext_bg.xml"
+        "merged": "com.learningassistant.app-merged_res-36:/anim_slide_up.xml.flat",
+        "source": "com.learningassistant.app-main-38:/anim/slide_up.xml"
     },
     {
-        "merged": "com.learningassistant.app-merged_res-29:/layout_activity_quiz.xml.flat",
-        "source": "com.learningassistant.app-main-31:/layout/activity_quiz.xml"
+        "merged": "com.learningassistant.app-merged_res-36:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "com.learningassistant.app-main-38:/mipmap-xhdpi/ic_launcher_round.png"
     },
     {
-        "merged": "com.learningassistant.app-merged_res-29:/drawable_hint_card_bg.xml.flat",
-        "source": "com.learningassistant.app-main-31:/drawable/hint_card_bg.xml"
+        "merged": "com.learningassistant.app-merged_res-36:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.learningassistant.app-main-38:/mipmap-hdpi/ic_launcher.png"
     },
     {
-        "merged": "com.learningassistant.app-merged_res-29:/layout_activity_dashboard.xml.flat",
-        "source": "com.learningassistant.app-main-31:/layout/activity_dashboard.xml"
+        "merged": "com.learningassistant.app-merged_res-36:/drawable_flashcard_bg.xml.flat",
+        "source": "com.learningassistant.app-main-38:/drawable/flashcard_bg.xml"
     },
     {
-        "merged": "com.learningassistant.app-merged_res-29:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
-        "source": "com.learningassistant.app-main-31:/mipmap-xxxhdpi/ic_launcher_round.png"
+        "merged": "com.learningassistant.app-merged_res-36:/layout_activity_login.xml.flat",
+        "source": "com.learningassistant.app-main-38:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.learningassistant.app-merged_res-36:/drawable_ic_close_red.xml.flat",
+        "source": "com.learningassistant.app-main-38:/drawable/ic_close_red.xml"
+    },
+    {
+        "merged": "com.learningassistant.app-merged_res-36:/drawable_rounded_card_blue.xml.flat",
+        "source": "com.learningassistant.app-main-38:/drawable/rounded_card_blue.xml"
+    },
+    {
+        "merged": "com.learningassistant.app-merged_res-36:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.learningassistant.app-main-38:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.learningassistant.app-merged_res-36:/layout_activity_history.xml.flat",
+        "source": "com.learningassistant.app-main-38:/layout/activity_history.xml"
+    },
+    {
+        "merged": "com.learningassistant.app-merged_res-36:/anim_slide_out_left.xml.flat",
+        "source": "com.learningassistant.app-main-38:/anim/slide_out_left.xml"
+    },
+    {
+        "merged": "com.learningassistant.app-merged_res-36:/drawable_button_green.xml.flat",
+        "source": "com.learningassistant.app-main-38:/drawable/button_green.xml"
+    },
+    {
+        "merged": "com.learningassistant.app-merged_res-36:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "com.learningassistant.app-main-38:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.learningassistant.app-merged_res-36:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.learningassistant.app-main-38:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.learningassistant.app-merged_res-36:/drawable_edittext_bg.xml.flat",
+        "source": "com.learningassistant.app-main-38:/drawable/edittext_bg.xml"
+    },
+    {
+        "merged": "com.learningassistant.app-merged_res-36:/layout_item_history.xml.flat",
+        "source": "com.learningassistant.app-main-38:/layout/item_history.xml"
+    },
+    {
+        "merged": "com.learningassistant.app-merged_res-36:/layout_activity_register.xml.flat",
+        "source": "com.learningassistant.app-main-38:/layout/activity_register.xml"
+    },
+    {
+        "merged": "com.learningassistant.app-merged_res-36:/layout_activity_study_plan.xml.flat",
+        "source": "com.learningassistant.app-main-38:/layout/activity_study_plan.xml"
+    },
+    {
+        "merged": "com.learningassistant.app-merged_res-36:/layout_activity_results.xml.flat",
+        "source": "com.learningassistant.app-main-38:/layout/activity_results.xml"
+    },
+    {
+        "merged": "com.learningassistant.app-merged_res-36:/layout_activity_flashcards.xml.flat",
+        "source": "com.learningassistant.app-main-38:/layout/activity_flashcards.xml"
+    },
+    {
+        "merged": "com.learningassistant.app-merged_res-36:/drawable_badge_ai_bg.xml.flat",
+        "source": "com.learningassistant.app-main-38:/drawable/badge_ai_bg.xml"
     }
 ]

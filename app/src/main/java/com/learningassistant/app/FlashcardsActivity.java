@@ -1,7 +1,5 @@
 package com.learningassistant.app;
 
-import android.animation.AnimatorInflater;
-import android.animation.AnimatorSet;
 import android.os.Bundle;
 import android.view.View;
 import android.view.animation.AnimationUtils;
@@ -65,30 +63,35 @@ public class FlashcardsActivity extends AppCompatActivity {
         tvPromptLabel.setVisibility(View.GONE);
         tvPromptText.setVisibility(View.GONE);
 
-        ClaudeApiHelper.generateFlashcards(topic, new ClaudeApiHelper.ApiCallback() {
+        // Create ClaudeApiHelper instance
+        ClaudeApiHelper helper = new ClaudeApiHelper();
+
+        // Generate flashcards with simplified callback
+        helper.generateFlashcards(topic, 5, new ClaudeApiHelper.ClaudeCallback() {
             @Override
-            public void onSuccess(String response, String promptUsed) {
+            public void onSuccess(String response) {
                 setLoading(false);
-                // Show prompt
-                tvPromptLabel.setVisibility(View.VISIBLE);
-                tvPromptText.setVisibility(View.VISIBLE);
-                tvPromptText.setText(promptUsed);
 
                 // Parse JSON response
                 try {
                     // Strip markdown fences if present
                     String clean = response.trim();
                     if (clean.startsWith("```")) {
-                        int start = clean.indexOf("{");
-                        int end   = clean.lastIndexOf("}");
-                        if (start != -1 && end != -1) clean = clean.substring(start, end + 1);
+                        int start = clean.indexOf("[");
+                        int end   = clean.lastIndexOf("]");
+                        if (start != -1 && end != -1) {
+                            clean = clean.substring(start, end + 1);
+                        }
                     }
-                    JSONObject json = new JSONObject(clean);
-                    JSONArray arr   = json.getJSONArray("flashcards");
+
+                    JSONArray arr = new JSONArray(clean);
                     List<Flashcard> cards = new ArrayList<>();
                     for (int i = 0; i < arr.length(); i++) {
                         JSONObject obj = arr.getJSONObject(i);
-                        cards.add(new Flashcard(obj.getString("front"), obj.getString("back")));
+                        cards.add(new Flashcard(
+                                obj.getString("question"),
+                                obj.getString("answer")
+                        ));
                     }
                     displayFlashcards(cards);
                 } catch (Exception e) {
@@ -175,7 +178,7 @@ public class FlashcardsActivity extends AppCompatActivity {
     private void setLoading(boolean loading) {
         pbLoading.setVisibility(loading ? View.VISIBLE : View.GONE);
         btnGenerate.setEnabled(!loading);
-        btnGenerate.setText(loading ? "Generating…" : getString(R.string.btn_generate_flashcards));
+        btnGenerate.setText(loading ? "Generating…" : "Generate Flashcards");
     }
 
     @Override

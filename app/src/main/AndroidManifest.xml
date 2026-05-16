@@ -19,6 +19,7 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+
         <activity android:name=".RegisterActivity"    android:exported="false" />
         <activity android:name=".InterestsActivity"   android:exported="false" />
         <activity android:name=".DashboardActivity"   android:exported="false" />
@@ -26,5 +27,23 @@
         <activity android:name=".ResultsActivity"     android:exported="false" />
         <activity android:name=".FlashcardsActivity"  android:exported="false" />
         <activity android:name=".StudyPlanActivity"   android:exported="false" />
+
+        <!-- NEW ACTIVITIES FOR TASK 10.1D -->
+        <activity android:name=".HistoryActivity"     android:exported="false" />
+        <activity android:name=".ProfileActivity"     android:exported="false" />
+        <activity android:name=".UpgradeActivity"     android:exported="false" />
+
+        <!-- FileProvider for sharing QR codes -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.provider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
     </application>
+
 </manifest>
